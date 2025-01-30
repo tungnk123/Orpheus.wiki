@@ -1,0 +1,4 @@
+- Normal Search (MediaStore) + Advanced Search (File System Scan)
+- Use Media3 ExoPlayer instead of MediaPlayer
+- Add music from Spotify API
+- Lyric music from Musixmatch
