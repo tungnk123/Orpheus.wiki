@@ -2,3 +2,4 @@
 - Use Media3 ExoPlayer instead of MediaPlayer
 - Add music from Spotify API
 - Lyric music from Musixmatch
+- Vinyl Album Player
