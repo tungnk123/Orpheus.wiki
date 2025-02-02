@@ -1,5 +1,6 @@
 - Normal Search (MediaStore) + Advanced Search (File System Scan)
 - Use Media3 ExoPlayer instead of MediaPlayer
-- Add music from Spotify API
-- Lyric music from Musixmatch
+- Add music from Spotify API, Youtube music
+- Lyric music from Musixmatch, Youtube music API
 - Vinyl Album Player
+- Download music, download lyric file
