@@ -4,3 +4,4 @@
 - Lyric music from Musixmatch, Youtube music API
 - Vinyl Album Player
 - Download music, download lyric file
+- DataStore instead of SharedPreferences
