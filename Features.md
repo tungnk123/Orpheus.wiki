@@ -5,3 +5,4 @@
 - Vinyl Album Player
 - Download music, download lyric file
 - DataStore instead of SharedPreferences
+- MediaLibraryService > MediaSessionService
