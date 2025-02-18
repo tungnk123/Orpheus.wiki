@@ -7,3 +7,4 @@
 - DataStore instead of SharedPreferences
 - MediaLibraryService > MediaSessionService
 - Google Assistance
+- Widget, Custom notification
